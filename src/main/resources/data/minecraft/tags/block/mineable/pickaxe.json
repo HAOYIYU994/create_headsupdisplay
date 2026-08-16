@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "create_headsupdisplay:display_terminal",
+    "create_headsupdisplay:display_terminal_pro",
+    "create_headsupdisplay:omni_core",
+    "create_headsupdisplay:link_block",
+    "create_headsupdisplay:display",
+    "create_headsupdisplay:nbt_reader",
+    "create_headsupdisplay:fast_display_link"
+  ]
+}
