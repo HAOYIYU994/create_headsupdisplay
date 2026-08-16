@@ -25,9 +25,15 @@ public class HeadMountDisplayItem extends Item implements Equipable {
         super(properties);
         // 注册谓词，让头盔被识别为护目镜（仅注册一次）
         if (!predicateRegistered) {
-            GogglesItem.addIsWearingPredicate(player ->
-                    player.getItemBySlot(EquipmentSlot.HEAD).getItem() instanceof HeadMountDisplayItem
-            );
+            GogglesItem.addIsWearingPredicate(player -> {
+                try {
+                    return com.github.haoyiyu.create_headsupdisplay.integration.CuriosIntegration
+                            .findHeadMountDisplay(player).getItem() instanceof HeadMountDisplayItem;
+                } catch (Throwable t) {
+                    // Curios 未安装时安全降级到原版头盔槽
+                    return player.getItemBySlot(EquipmentSlot.HEAD).getItem() instanceof HeadMountDisplayItem;
+                }
+            });
             predicateRegistered = true;
         }
     }

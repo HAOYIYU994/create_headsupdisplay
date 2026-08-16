@@ -39,7 +39,16 @@ public class HudOverlayRenderer {
         Minecraft mc = Minecraft.getInstance();
         Player player = mc.player;
         if (player == null) return;
+        // 优先原版头盔槽，其次 Curios 饰品栏（软依赖，未安装时安全降级）
         ItemStack helmet = player.getInventory().armor.get(3);
+        if (!(helmet.getItem() instanceof HeadMountDisplayItem)) {
+            try {
+                helmet = com.github.haoyiyu.create_headsupdisplay.integration.CuriosIntegration
+                        .findHeadMountDisplay(player);
+            } catch (Throwable t) {
+                helmet = ItemStack.EMPTY;
+            }
+        }
         if (!(helmet.getItem() instanceof HeadMountDisplayItem)) return;
         BlockPos boundTerminal = HeadMountDisplayItem.getBoundTerminalPos(helmet);
         if (boundTerminal == null) {
