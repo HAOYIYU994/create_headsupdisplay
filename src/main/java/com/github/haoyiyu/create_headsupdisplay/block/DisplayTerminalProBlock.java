@@ -19,7 +19,7 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.phys.BlockHitResult;
 
-public class DisplayTerminalProBlock extends BaseEntityBlock {
+public class DisplayTerminalProBlock extends BaseEntityBlock implements HudWrenchable {
     public static final DirectionProperty FACING = HorizontalDirectionalBlock.FACING;
     public static final MapCodec<DisplayTerminalProBlock> CODEC = simpleCodec(DisplayTerminalProBlock::new);
 

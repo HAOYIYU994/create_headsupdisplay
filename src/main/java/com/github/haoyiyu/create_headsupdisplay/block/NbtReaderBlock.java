@@ -25,7 +25,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jetbrains.annotations.Nullable;
 
-public class NbtReaderBlock extends BaseEntityBlock {
+public class NbtReaderBlock extends BaseEntityBlock implements HudWrenchable {
     public static final DirectionProperty FACING = DirectionalBlock.FACING;
 
     private static final VoxelShape SHAPE_UP    = Block.box(5, 0, 5, 11, 4, 11);

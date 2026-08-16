@@ -17,7 +17,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 
-public class DisplayTerminalBlock extends BaseEntityBlock {
+public class DisplayTerminalBlock extends BaseEntityBlock implements HudWrenchable {
     public static final MapCodec<DisplayTerminalBlock> CODEC = simpleCodec(DisplayTerminalBlock::new);
 
     public DisplayTerminalBlock(Properties properties) {

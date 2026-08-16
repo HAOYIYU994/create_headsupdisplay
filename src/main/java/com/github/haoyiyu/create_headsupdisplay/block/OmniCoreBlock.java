@@ -23,7 +23,7 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.phys.BlockHitResult;
 import org.jetbrains.annotations.Nullable;
 
-public class OmniCoreBlock extends HorizontalDirectionalBlock implements EntityBlock {
+public class OmniCoreBlock extends HorizontalDirectionalBlock implements EntityBlock, HudWrenchable {
     public static final MapCodec<OmniCoreBlock> CODEC = simpleCodec(OmniCoreBlock::new);
 
     public OmniCoreBlock(Properties properties) {

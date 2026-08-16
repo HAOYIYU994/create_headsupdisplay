@@ -21,7 +21,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jetbrains.annotations.Nullable;
 
-public class DisplayBlock extends HorizontalDirectionalBlock implements EntityBlock {
+public class DisplayBlock extends HorizontalDirectionalBlock implements EntityBlock, HudWrenchable {
     public static final DirectionProperty FACING = HorizontalDirectionalBlock.FACING;
     public static final EnumProperty<Shape> SHAPE = EnumProperty.create("shape", Shape.class);
     public static final MapCodec<DisplayBlock> CODEC = simpleCodec(DisplayBlock::new);

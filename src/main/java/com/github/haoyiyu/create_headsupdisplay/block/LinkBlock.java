@@ -22,7 +22,7 @@ import org.jetbrains.annotations.Nullable;
  * 链接方块：贴在 Display Terminal 上，将 OmniCore 连接到终端。
  * 放置方向由玩家点击面决定。
  */
-public class LinkBlock extends BaseEntityBlock {
+public class LinkBlock extends BaseEntityBlock implements HudWrenchable {
     public static final DirectionProperty FACING = DirectionalBlock.FACING;
 
     // 小方块碰撞箱（6x6x4 像素，贴在面上）
